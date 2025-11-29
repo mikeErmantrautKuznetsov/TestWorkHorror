@@ -1,0 +1,11 @@
+Model Information:
+* title:	Street Light
+* source:	https://sketchfab.com/3d-models/street-light-d5075a6e2c3347e2ae7b8280938cb661
+* author:	LazySakana (https://sketchfab.com/lazysakana)
+
+Model License:
+* license type:	CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+* requirements:	Author must be credited. Modified versions must have the same license. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Street Light" (https://sketchfab.com/3d-models/street-light-d5075a6e2c3347e2ae7b8280938cb661) by LazySakana (https://sketchfab.com/lazysakana) licensed under CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Papper Cup
+* source:	https://sketchfab.com/3d-models/papper-cup-804f8d7fe85049debc52575c376912ae
+* author:	obengmetalik (https://sketchfab.com/obengmetalik)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Papper Cup" (https://sketchfab.com/3d-models/papper-cup-804f8d7fe85049debc52575c376912ae) by obengmetalik (https://sketchfab.com/obengmetalik) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
